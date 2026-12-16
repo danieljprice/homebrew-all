@@ -1,6 +1,6 @@
 cask "fourdv-player" do
-  version "0.1.1"
-  sha256 "e7c3d932339dcbf9f1f37f959ba72497239401b684547514dde44b61c7035a0a"
+  version "0.1.2"
+  sha256 "61f14794b4162189ec15cca24af48c604fc45a07eb929e141e2c750374a7ff70"
 
   url "https://github.com/danieljprice/4dv/releases/download/v#{version}/FourDVPlayer.zip"
   name "4DV Player"
